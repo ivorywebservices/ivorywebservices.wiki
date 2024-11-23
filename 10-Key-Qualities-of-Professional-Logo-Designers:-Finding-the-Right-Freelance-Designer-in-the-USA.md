@@ -28,3 +28,15 @@ In this article, we will discuss the top 10 qualities of a good graphic designer
 Looking for Custom Logo Design Services in the USA?
 
 If you haven’t decided whom to hire, then we have a lot to offer. Don’t worry about the revisions, we offer plenty of them, and rest assured about the quality outcome.
+
+About Us:
+
+Ivory Web Services is a one-stop solution for all your web-related requirements. Be it web designing/development, logo designing, or business card design, we cover everything. Just tell us what you need, and we will give you the solution.
+
+Contact Info:
+
+Website: www.ivorywebservices.com
+
+Email Id:info@ivorywebservices.com
+
+Call: (305)780-557
